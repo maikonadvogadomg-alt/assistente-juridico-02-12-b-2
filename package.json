@@ -1,11 +1,51 @@
 {
   "name": "assistente-juridico",
-  "version": "2.12.1",
+  "version": "1.0.0",
+  "description": "assistente-juridico-02-12-B (2)",
+  "author": "Maikon",
   "private": true,
-  "description": "Assistente IA Jurídico (versão da Replit) — pronto para Netlify e APK, com as regras do servidor funcionando sem servidor.",
-  "scripts": {
-    "build": "node scripts/montar.mjs",
-    "start": "node scripts/servir.mjs",
-    "dev": "node scripts/montar.mjs && node scripts/servir.mjs"
+  "main": "electron/main.cjs",
+  "portaDoPrograma": 7710,
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.maikonadvogadomgalt.assistentejuridico0212b2.pc",
+    "productName": "assistente-juridico-02-12-B (2)",
+    "executableName": "assistente-juridico-02-12-b-2",
+    "directories": {
+      "output": "release"
+    },
+    "asar": false,
+    "files": [
+      "**/*",
+      "!android/**",
+      "!.github/**",
+      "!release/**",
+      "!exe/**",
+      "!node_modules/.cache/**",
+      "!*.zip",
+      "!.sk/**",
+      "!apk.config.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "icons/icon-512.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "assistente-juridico-02-12-B (2)",
+      "artifactName": "assistente-juridico-02-12-b-2-Instalar.exe"
+    },
+    "portable": {
+      "artifactName": "assistente-juridico-02-12-b-2-sem-instalar.exe"
+    }
   }
 }
