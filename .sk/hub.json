@@ -1,0 +1,59 @@
+{
+  "titulo": "assistente-juridico-02-12-B (2)",
+  "arquivo": "index.html",
+  "itens": [
+    {
+      "path": "app/auditoria.html",
+      "nome": "Auditoria Master - Dr. MAIKON DA ROCHA CALDEIRA",
+      "desc": "",
+      "on": false,
+      "icone": "app/icon-192.png"
+    },
+    {
+      "path": "app/index.html",
+      "nome": "Assistente IA Jurídico",
+      "desc": "",
+      "on": false,
+      "icone": "app/icon-192.png"
+    },
+    {
+      "path": "fonte-replit/client/index.html",
+      "nome": "Assistente Jurídico IA",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "fonte-replit/client/public/auditoria.html",
+      "nome": "Auditoria Master - Dr. MAIKON DA ROCHA CALDEIRA",
+      "desc": "",
+      "on": false,
+      "icone": "fonte-replit/client/public/icon-192.png"
+    },
+    {
+      "path": "fonte-replit/client/public/comparador.html",
+      "nome": "Comparador Jurídico — TJMG + BCB",
+      "desc": "",
+      "on": false,
+      "icone": "fonte-replit/client/public/icon-192.png"
+    },
+    {
+      "path": "fonte-replit/index.html",
+      "nome": "Assistente IA Jurídico",
+      "desc": "",
+      "on": true,
+      "icone": ""
+    },
+    {
+      "path": "fonte-replit/public/auditoria.html",
+      "nome": "Auditoria Master - Dr. MAIKON DA ROCHA CALDEIRA",
+      "desc": "",
+      "on": false,
+      "icone": "fonte-replit/public/icon-192.png"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "escuro",
+  "links": []
+}
