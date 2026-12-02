@@ -1,0 +1,3 @@
+Assinatura fixa do APK de teste (a mesma em todo build do GitHub).
+Se o celular disser "conflito de assinatura" ou "app não instalado": desinstale UMA vez o IA Jurídico antigo e instale o novo. Daí em diante ele atualiza por cima.
+Deixe o repositório PRIVADO.

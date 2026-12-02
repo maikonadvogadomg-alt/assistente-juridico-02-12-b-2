@@ -1,0 +1,11 @@
+{
+  "name": "assistente-juridico",
+  "version": "2.12.1",
+  "private": true,
+  "description": "Assistente IA Jurídico (versão da Replit) — pronto para Netlify e APK, com as regras do servidor funcionando sem servidor.",
+  "scripts": {
+    "build": "node scripts/montar.mjs",
+    "start": "node scripts/servir.mjs",
+    "dev": "node scripts/montar.mjs && node scripts/servir.mjs"
+  }
+}
